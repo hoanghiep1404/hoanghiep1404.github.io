@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DHL Performance</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #facc15, #f97316);
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 28px;
+}
+
+.hero p {
+    max-width: 600px;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: black;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+/* SECTION */
+section {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* KPI */
+.kpi {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px,1fr));
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.kpi div {
+    background: #334155;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.highlight {
+    color: #facc15;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: black;
+    color: gray;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Precision Drives Sustainability</h1>
+    <p>Transforming operational bottlenecks into competitive advantages using SCOR & Smart Efficiency.</p>
+    <a href="#roadmap" class="btn">View the Roadmap</a>
+</div>
+
+<!-- CHALLENGE -->
+<section>
+<h2>📉 The Crisis Context</h2>
+<div class="card">
+    <p>System faced a "Double Decline" in KPIs.</p>
+
+    <div class="kpi">
+        <div>OTD<br><span class="highlight">86%</span></div>
+        <div>FAF<br><span class="highlight">9%</span></div>
+        <div>Cost<br><span class="highlight">+6%</span></div>
+        <div>Carbon<br><span class="highlight">+12%</span></div>
+    </div>
+</div>
+</section>
+
+<!-- SCOR -->
+<section>
+<h2>🔍 SCOR Analysis</h2>
+<div class="card">
+    <p><b>Root cause:</b> Deliver stage</p>
+    <p>High FAF → repeated delivery → wasteful cycle</p>
+</div>
+</section>
+
+<!-- INSIGHT -->
+<section>
+<h2>⚖️ Smart Efficiency</h2>
+<div class="card">
+    <p><b>False Trade-off:</b> Carbon increase = waste</p>
+    <p>Fix FAF → Improve OTD + Reduce Carbon</p>
+</div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap">
+<h2>🚀 6-Week Roadmap</h2>
+
+<div class="card">
+    <h3>Week 1–2</h3>
+    <p>Diagnosis & hotspot analysis</p>
+</div>
+
+<div class="card">
+    <h3>Week 3–4</h3>
+    <p>Pilot: Contact-before-delivery & routing</p>
+</div>
+
+<div class="card">
+    <h3>Week 5–6</h3>
+    <p>Scale & optimize system</p>
+</div>
+
+</section>
+
+<!-- TARGET -->
+<section>
+<h2>🎯 Target</h2>
+<div class="card">
+    <p>FAF <span class="highlight">< 5%</span></p>
+    <p>OTD ≥ <span class="highlight">92%</span></p>
+    <p>Carbon ↓ 10% | Cost ↓ 5%</p>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>"True speed comes from precision"</p>
+    <p>DHL Performance Team</p>
+</footer>
+
+</body>
+</html>
